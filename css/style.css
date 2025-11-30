@@ -1,0 +1,86 @@
+/* Full-page background */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+
+  background: linear-gradient(135deg, #6a11cb, #2d2b2b);
+  display: flex;
+  flex-direction: column;  /* Stack card + footer */
+}
+
+
+/* Card styling */
+.signup-card {
+  max-width: 400px;
+  width: 100%;
+  padding: 25px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.95);  /* soft white */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(5px);
+}
+
+/* Headings */
+.signup-card h2 {
+  font-weight: bold;
+  color: #333;
+}
+
+.signup-card p {
+  color: #666;
+}
+
+/* Improve form fields */
+.form-control {
+  padding: 10px;
+  font-size: 15px;
+  border-radius: 6px;
+}
+
+.form-control:focus {
+  border-color: #6a11cb;
+  box-shadow: 0 0 5px rgba(106, 17, 203, 0.4);
+}
+
+/* Button styling */
+.btn-primary {
+  background: #6a11cb;
+  border: none;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 6px;
+}
+
+.btn-primary:hover {
+  background: #5011a8;
+}
+
+/* Checkbox label spacing */
+.form-check-label {
+  font-size: 14px;
+  color: #444;
+}
+
+/* Error messages */
+.invalid-feedback {
+  font-size: 13px;
+}
+
+footer a {
+  color: #7f5bff;
+}
+
+footer a:hover {
+  text-decoration: underline;
+  color: #a88bff;
+}
+
+.main-wrapper {
+  flex: 1;                         /* Push footer to bottom */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
